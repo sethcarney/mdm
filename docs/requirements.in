@@ -19,7 +19,7 @@ pymdown-extensions==13.1.2
 # urllib3 advisories in 2.7.0: unbounded chunk-size line buffering in
 # HTTPResponse.stream()/read_chunked(), HTTPS proxy TLS configuration being
 # ignored or overridden, and an infinite loop in chunked Deflate streaming.
-urllib3==2.8.0
+urllib3==2.8.1
 
 # Transitive dependency (via requests), pinned explicitly to stay ahead of
 # GHSA-6q48-6c7w-9gw2: certifi before 2026.10.18 bundles the distrusted
